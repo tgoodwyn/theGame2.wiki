@@ -63,14 +63,20 @@ Player has three options per turn. They generate by hitting the generate button.
 #### Classes/SKS
 * Classes
   * Elements
-* Player
+ * Player
 
 * Buttons
 
 * SKS
-  * GameScene
-* MainMenu scene
-* High score scene
+ * loading scene
+ * main menu scene
+ * gameScene
+ * High score page
+ * settings page
+  * two settings to start
+   * number of columns
+   * AI difficulty
+
 
 [Back to top ^](#)
 
