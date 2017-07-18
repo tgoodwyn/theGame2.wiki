@@ -84,7 +84,7 @@ _planing your game_
 #### Week 2
 
 schedule:
-monday - object oriented programming, element class and player class - all day (complete)
+#### monday - object oriented programming, element class and player class - all day (complete)
 
 ##### tuesday - debugging and polish for first playable build
 ###### finish first playable build and playtest - 2 hours (complete)
@@ -102,7 +102,7 @@ monday - object oriented programming, element class and player class - all day (
 ##### fix AI ability to attack - 4 hours
 
 #### friday - no tasks
-###
+###### something
 
 weekly tasks:
 
