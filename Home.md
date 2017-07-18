@@ -87,12 +87,11 @@ schedule:
 monday - object oriented programming, element class and player class (complete)
 
 ##### tuesday - debugging and polish for first playable build
-#### debug opponentTransform function
+#### debug opponentTransform function (complete)
 - try using player class and element class for transform conditionals in opponentTurnSelection function
+#### revamp contacts and UI - 2 hours
+- start with implementing user selection for starting element
 
-#### 
-#### 
-#### 
 wednesday - resume ai building
 
 weekly tasks:
@@ -103,7 +102,6 @@ turns taken count
 high score (buggy)
 generate button
 
-##### still needs doing:
 
 ##### sometimes bugs:
 * opponent transforms not working?
@@ -119,6 +117,8 @@ generate button
 * generate button needs polish
 * tutorial text that appears/vanishes at start of game
 
+##### efficiency improvements
+* change when health drops below 0 to reset to 0 from being something inside the update function to being something that happens inside the elements class
 
 #### make a function for randomizing opponent's starting element (complete, needs debugging)
 AI picks first they just pick 1 of the 5 elements, randomly (finished)
