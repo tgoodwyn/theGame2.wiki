@@ -83,8 +83,12 @@ _planing your game_
 
 #### Week 2
 
+#### goals for week: 
+* get UI polished enough to do lots of playtesting next week
+* get code organized enough by end of week so its quick/easy to make changes to AI based on playtesting
+
 schedule:
-#### monday - object oriented programming, element class and player class - all day (complete)
+##### monday - object oriented programming, element class and player class - all day (complete)
 
 ##### tuesday - debugging and polish for first playable build
 ###### finish first playable build and playtest - 2 hours (complete)
@@ -148,11 +152,7 @@ AI picks first they just pick 1 of the 5 elements, randomly (finished)
 -- need an array that gets added to when an AI's element goes to a value greater than 0 - arrayOfAITransformableElements
 -- the .count of this array is what get's rng 
 
-##### make a button for selecting "generate" and add consequences (week 2 - 2 hours - complete - 2 hours taken)
 
-##### add "transforming" drag mechanism (week 2 - 4 hours - complete - 4 hours taken)
-
-##### add "balancing" drag mechanism (week 2 - 4 hours - complete - 2 hours taken)
 
 ##### Week 3
 
@@ -189,5 +189,11 @@ submitting to the App Store
 
 read initial feedback on app store
 plan marketing strategy/pitch/elevator speech
+
+
+#### completed tasks
+* make a button for selecting "generate" and add consequences (week 2 - 2 hours - complete - 2 hours taken)
+* add "transforming" drag mechanism (week 2 - 4 hours - complete - 4 hours taken)
+* add "balancing" drag mechanism (week 2 - 4 hours - complete - 2 hours taken)
 
 [Back to top ^](#)
