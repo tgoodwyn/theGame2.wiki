@@ -85,7 +85,14 @@ _planing your game_
 
 schedule:
 monday - object oriented programming, element class and player class (complete)
-tuesday - debugging and polish for first playable build
+
+##### tuesday - debugging and polish for first playable build
+#### debug opponentTransform function
+- try using player class and element class for transform conditionals in opponentTurnSelection function
+
+#### 
+#### 
+#### 
 wednesday - resume ai building
 
 weekly tasks:
@@ -96,13 +103,21 @@ turns taken count
 high score (buggy)
 generate button
 
-still needs doing:
-transforms not working
-player able to drag to elements that don't interact and the turn passing (test)
-high score label does not record the final score
-reset button
-generate button needs polish
-tutorial text that appears/vanishes at start of game
+##### still needs doing:
+
+##### sometimes bugs:
+* opponent transforms not working?
+* player able to drag to elements that don't interact and the turn passing (test) ?
+
+##### definite bugs: 
+* high score label does not record the final score
+
+##### definite missing
+* user selection of starting element
+* random selection of AI's starting element
+* reset button
+* generate button needs polish
+* tutorial text that appears/vanishes at start of game
 
 
 #### make a function for randomizing opponent's starting element (complete, needs debugging)
@@ -119,11 +134,11 @@ AI picks first they just pick 1 of the 5 elements, randomly (finished)
 -- need an array that gets added to when an AI's element goes to a value greater than 0 - arrayOfAITransformableElements
 -- the .count of this array is what get's rng 
 
-##### make a button for selecting "generate" and add consequences (week 2 - 2 hours)
+##### make a button for selecting "generate" and add consequences (week 2 - 2 hours - complete - 2 hours taken)
 
-##### add "transforming" drag mechanism (week 2 - 4 hours)
+##### add "transforming" drag mechanism (week 2 - 4 hours - complete - 4 hours taken)
 
-##### add "balancing" drag mechanism (week 2 - 4 hours)
+##### add "balancing" drag mechanism (week 2 - 4 hours - complete - 2 hours taken)
 
 ##### Week 3
 
