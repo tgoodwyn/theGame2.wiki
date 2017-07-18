@@ -93,16 +93,20 @@ schedule:
 ###### revamp contacts and UI - 2 hours
 - start with implementing user selection for starting element & then grid rearranges itself 
 
-#### wednesday - 3 tasks
+#### wednesday - clean up code - 3 tasks
 ##### continue work on player selecting starting element - 2 hours
 ##### add to property health of class element that if health dips below zero, its value resets to zero - 1 hour
 ##### add to player class two arrays: supportable elements and damageable elements - 4 hours
 
-#### thursday - 1 task
+#### thursday - refine AI - 1 task
 ##### fix AI ability to attack - 4 hours
 
-#### friday - no tasks
-###### something
+#### friday - work on icons
+###### pick five icon images - 2 hours
+###### shade each of these icons the color that they represent - 2 hours
+###### put them in a square frame - 1 hour
+###### replace the circle sprites with these framed icons - 1 hour
+###### test - 1 hour
 
 weekly tasks:
 
