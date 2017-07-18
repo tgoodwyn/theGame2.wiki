@@ -86,20 +86,20 @@ _planing your game_
 schedule:
 monday - object oriented programming, element class and player class - all day (complete)
 
-### tuesday - debugging and polish for first playable build
-## finish first playable build and playtest - 2 hours (complete)
-## debug opponentTransform function - 3 hours (complete, took 3 hours)
+##### tuesday - debugging and polish for first playable build
+###### finish first playable build and playtest - 2 hours (complete)
+###### debug opponentTransform function - 3 hours (complete, took 3 hours)
 - try using player class and element class for transform conditionals in opponentTurnSelection function
-## revamp contacts and UI - 2 hours
+###### revamp contacts and UI - 2 hours
 - start with implementing user selection for starting element & then grid rearranges itself 
 
-### wednesday - 3 tasks
-## continue work on player selecting starting element - 2 hours
-## add to property health of class element that if health dips below zero, its value resets to zero - 1 hour
-## add to player class two arrays: supportable elements and damageable elements - 4 hours
+#### wednesday - 3 tasks
+##### continue work on player selecting starting element - 2 hours
+##### add to property health of class element that if health dips below zero, its value resets to zero - 1 hour
+##### add to player class two arrays: supportable elements and damageable elements - 4 hours
 
 #### thursday - 1 task
-### fix AI ability to attack - 4 hours
+##### fix AI ability to attack - 4 hours
 
 #### friday - no tasks
 ###
