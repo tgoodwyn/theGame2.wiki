@@ -1,6 +1,5 @@
 Welcome to the theGame2 wiki!
 
-Welcome to the elementsAI wiki!
 
 ## Table of Contents
   * [Game Design](#game-design)
