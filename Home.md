@@ -63,6 +63,8 @@ Player has three options per turn. They generate by hitting the generate button.
 #### Classes/SKS
 * Classes
   * Elements
+* Player
+
 * Buttons
 
 * SKS
