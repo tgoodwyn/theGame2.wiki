@@ -89,9 +89,14 @@ Player has three options per turn. They generate by hitting the generate button.
 _planing your game_
 * see previous design documents
 
+##### completed tasks for this version of the game
+* make a button for selecting "generate" and add consequences (week 2 - 2 hours - complete - 2 hours taken)
+* add "transforming" drag mechanism (week 2 - 4 hours - complete - 4 hours taken)
+* add "balancing" drag mechanism (week 2 - 4 hours - complete - 2 hours taken)
+
 #### Week 2
 
-#### goals for week: 
+##### goals for week: 
 * get UI polished enough to do lots of playtesting next week
 * get code organized enough by end of week so its quick/easy to make changes to AI based on playtesting
 
@@ -102,106 +107,63 @@ schedule:
 ###### finish first playable build and playtest - 2 hours (complete)
 ###### debug opponentTransform function - 3 hours (complete, took 3 hours)
 - try using player class and element class for transform conditionals in opponentTurnSelection function
-###### revamp contacts and UI - 2 hours
-- start with implementing user selection for starting element & then grid rearranges itself 
-
-#### wednesday - clean up code - 3 tasks
-##### continue work on player selecting starting element - 2 hours
-##### add to property health of class element that if health dips below zero, its value resets to zero - 1 hour
-##### add to player class two arrays: supportable elements and damageable elements - 4 hours
-
-#### thursday - refine AI - 1 task
-##### fix AI ability to attack - 4 hours
-
-#### friday - work on icons
-###### pick five icon images - 2 hours
-###### shade each of these icons the color that they represent - 2 hours
-###### put them in a square frame - 1 hour
-###### replace the circle sprites with these framed icons - 1 hour
-###### test - 1 hour
-
-weekly tasks:
-
-#### first playable build (complete)
-AI does 2 of 3 choices a turn - transform and generate
-turns taken count
-high score (buggy)
-generate button
 
 
-##### sometimes bugs:
-* opponent transforms not working?
-* player able to drag to elements that don't interact and the turn passing (test) ?
-
-##### definite bugs: 
-* high score label does not record the final score
-
-##### definite missing
-* user selection of starting element
-* random selection of AI's starting element
-* reset button
-* generate button needs polish
-* tutorial text that appears/vanishes at start of game
-
-##### efficiency improvements
-* change when health drops below 0 to reset to 0 from being something inside the update function to being something that happens inside the elements class
-
-#### make a function for randomizing opponent's starting element (complete, needs debugging)
-AI picks first they just pick 1 of the 5 elements, randomly (finished)
-* still needs debugging
-
-##### make a function for randomizing opponent's turn selection (2 /3 finished)
-* three choices for AI (same as player's three choices)
-* rng with set of three
-* if "generate" is selected - add 1 to value of AI's starting element (complete, needs debugging)
-* if "transform" is selected - (complete, needs debugging) 
--- then do an rng of all the elements that the AI has values > 0 for (up to 5)
--- so for this option, there will be the first rng of 1-3, if "2" is rolled, AI will do another roll of up to 5 for which element they are going to "transform"
--- need an array that gets added to when an AI's element goes to a value greater than 0 - arrayOfAITransformableElements
--- the .count of this array is what get's rng 
+##### wednesday - clean up code - 3 tasks
+1 - fix AI ability to attack - 4 hours (complete - 3 hours taken)
+2 - add to player class two arrays: supportable elements and damageable elements - 4 hours (complete, combined with task 1)
+3 - add to property health of class element that if health dips below zero, its value resets to zero - 1 hour (complete)
+4 - replace circles with squares
+5 - add additional columns
 
 
+##### thursday -
+1 - change generate button to an add button at top of screen (3 hours)
+2 - add animations that appear on bottom of screen when an event occurs (full day) 
 
-##### Week 3
+##### friday - 
+1 - finish animations on bottom (4 hours)
+2 - implement user selection of starting element (3 hours)
 
-[goals for the week]
-make the main menu scene (week 3)
-add a play button
-add a high score button
-
-make the high score scene (week 3)
-add a table with high scores and the names input for those high scores
+##### next week: 
+1 - finish user selection of starting element
+2 - implement rules for AI selection of starting element
+3 - implement button for selecting whether the player wants to go first or second
 
 
+#### Week 3
+##### weekly goals:
+* make the main menu scene (week 3)
+* add a play button
+  * goes to gameScene
+* add a "high score" button that goes to a high score scene
+  * add a table with high scores and the names input for those high scores
 
 
 #### Week 4
+##### weekly goals:
+* starting the polish
+* focus on art this week
+* add textures for each of the elementals
+* find graphical representations for each elements
+* implement textures - put pictures of elements on top of circles of corresponding colors
+* user testing
 
-starting the polish
-focus on art this week
-add textures for each of the elementals
-find graphical representations for each elements
-implement textures - put pictures of elements on top of circles of corresponding colors
-user testing
 
-[goals for the week, should be finishing all core gameplay]
-changes based on user testing
-more user testing
-apple developer account
-submit to app store
 
 
 #### Week 5
-
-submitting to the App Store
+##### weekly goals
+* changes based on user testing
+* more user testing
+* apple developer account
+* submit to app store
+* submitting to the App Store
 
 read initial feedback on app store
 plan marketing strategy/pitch/elevator speech
 
 
-#### completed tasks
-* make a button for selecting "generate" and add consequences (week 2 - 2 hours - complete - 2 hours taken)
-* add "transforming" drag mechanism (week 2 - 4 hours - complete - 4 hours taken)
-* add "balancing" drag mechanism (week 2 - 4 hours - complete - 2 hours taken)
+
 
 [Back to top ^](#)
