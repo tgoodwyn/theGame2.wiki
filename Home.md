@@ -106,12 +106,12 @@ schedule:
   * element class
   * player class
 
-##### tuesday - debugging and polish for first playable build
+##### tuesday -
 * finish first playable build and playtest - 2 hours (complete)
 * debug opponentTransform function - 3 hours (complete, took 3 hours)
 * work on opponentBalance function - 4 hours (incomplete)
 
-##### wednesday - clean up code - 3 tasks
+##### wednesday -
 * 1 - fix AI ability to attack - 4 hours (complete - 3 hours taken)
 * 2 - add to player class two arrays: supportable elements and damageable elements - 4 hours (complete, combined with task 1)
 * 3 - add to property health of class element that if health dips below zero, its value resets to zero - 1 hour (complete)
