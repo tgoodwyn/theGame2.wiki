@@ -104,31 +104,30 @@ schedule:
 ##### monday - object oriented programming, element class and player class - all day (complete)
 
 ##### tuesday - debugging and polish for first playable build
-###### finish first playable build and playtest - 2 hours (complete)
-###### debug opponentTransform function - 3 hours (complete, took 3 hours)
-- try using player class and element class for transform conditionals in opponentTurnSelection function
-
+* finish first playable build and playtest - 2 hours (complete)
+* debug opponentTransform function - 3 hours (complete, took 3 hours)
+* work on opponentBalance function - 4 hours (incomplete)
 
 ##### wednesday - clean up code - 3 tasks
-1 - fix AI ability to attack - 4 hours (complete - 3 hours taken)
-2 - add to player class two arrays: supportable elements and damageable elements - 4 hours (complete, combined with task 1)
-3 - add to property health of class element that if health dips below zero, its value resets to zero - 1 hour (complete)
-4 - replace circles with squares
-5 - add additional columns
+* 1 - fix AI ability to attack - 4 hours (complete - 3 hours taken)
+* 2 - add to player class two arrays: supportable elements and damageable elements - 4 hours (complete, combined with task 1)
+* 3 - add to property health of class element that if health dips below zero, its value resets to zero - 1 hour (complete)
+* 4 - replace circles with squares
+* 5 - add additional columns
 
 
 ##### thursday -
-1 - change generate button to an add button at top of screen (3 hours)
-2 - add animations that appear on bottom of screen when an event occurs (full day) 
+* 1 - change generate button to an add button at top of screen (3 hours)
+* 2 - add animations that appear on bottom of screen when an event occurs (full day) 
 
 ##### friday - 
-1 - finish animations on bottom (4 hours)
-2 - implement user selection of starting element (3 hours)
+* 1 - finish animations on bottom (4 hours)
+* 2 - implement user selection of starting element (3 hours)
 
 ##### next week: 
-1 - finish user selection of starting element
-2 - implement rules for AI selection of starting element
-3 - implement button for selecting whether the player wants to go first or second
+* 1 - finish user selection of starting element
+* 2 - implement rules for AI selection of starting element
+* 3 - implement button for selecting whether the player wants to go first or second
 
 
 #### Week 3
