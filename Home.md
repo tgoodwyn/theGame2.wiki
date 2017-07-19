@@ -101,7 +101,10 @@ _planing your game_
 * get code organized enough by end of week so its quick/easy to make changes to AI based on playtesting
 
 schedule:
-##### monday - object oriented programming, element class and player class - all day (complete)
+##### monday - 
+* add classes (all day)
+  * element class
+  * player class
 
 ##### tuesday - debugging and polish for first playable build
 * finish first playable build and playtest - 2 hours (complete)
