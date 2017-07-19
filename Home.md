@@ -28,7 +28,7 @@ The goal of the game is to beat the AI opponent.
 #### Gameplay Mechanics
 The player and the AI alternate turns.  The player has the choice of one of three options a turn. The options are to "generate", "transform", or "balance".  The player selects a starting element at the start of the game - if they choose "generate", they add a value of 1 to that element's value. If they choose transform, then they transform any one of the five elements into its supported element. If they choose balance, they subtract the value of one of their elements from the value of the opponent's element that that element weakens. A game is won when all of the opponent's elements have a value of 0.  a game is lost when all of a player's elements have a value of 0.
 
-A player can set a high score by having the greatest differential between the player's total score (the values of all their elements combined) and the opponent's total score (the values of all their elements combined).
+
 
 Supporting interactions:
 
