@@ -89,22 +89,19 @@ Player has three options per turn. They generate by hitting the generate button.
 _planing your game_
 * see previous design documents
 
-##### completed tasks for this version of the game
+##### completed tasks 
 * make a button for selecting "generate" and add consequences (week 2 - 2 hours - complete - 2 hours taken)
 * add "transforming" drag mechanism (week 2 - 4 hours - complete - 4 hours taken)
 * add "balancing" drag mechanism (week 2 - 4 hours - complete - 2 hours taken)
 
 #### Week 2
 
-##### goals for week: 
-* get UI polished enough to do lots of playtesting next week
-* get code organized enough by end of week so its quick/easy to make changes to AI based on playtesting
 
 schedule:
 ##### monday - 
 * add classes (all day)
-  * element class
-  * player class
+  * element class (complete)
+  * player class (complete)
 
 ##### tuesday -
 * finish first playable build and playtest - 2 hours (complete)
@@ -115,17 +112,20 @@ schedule:
 * 1 - fix AI ability to balance - 4 hours (complete - 3 hours taken)
 * 2 - add to opponentTurn function two arrays: supportable elements and damageable elements - 4 hours (complete, combined with task 1)
 * 3 - add to property health of class element that if health dips below zero, its value resets to zero - 1 hour (complete, added to update method instead)
-* 4 - replace circles with squares
-* 5 - add additional columns
+* 4 - update UI 
+  * add third column (complete)
+  * change generate button to an add button at top of screen (complete)
+  * replace circles with squares (1 hour + 3 hour to code connections & update classes)
+ 
 
 
 ##### thursday -
-* 1 - change generate button to an add button at top of screen (3 hours)
-* 2 - add animations that appear on bottom of screen when an event occurs (full day) 
+* 1 - add animations that appear on bottom of screen when an event occurs (half day)
+* 2 - implement user selection of starting element (3 hours)
 
 ##### friday - 
-* 1 - finish animations on bottom (4 hours)
-* 2 - implement user selection of starting element (3 hours)
+* 1 - finish tasks from thursday (4 hours)
+* 2 - playtest and update AI (3 hours)
 
 ##### next week: 
 * 1 - finish user selection of starting element
