@@ -46,7 +46,9 @@ metal -> wood
 water -> fire 
 
 #### Level Design
-In the final version of the game - the game scene will be a 5 x 5 grid.  Three columns: the columns on the far left, the far right, and the middle will belong to the player. The other two columns will belong to the AI opponent.  The player will only be able to manipulate elements from the middle column, but the other columns will serve as both a form of a reference and also a scoreboard.  There will be a button for "generate". There will also be a tally of the differential between the player's total score and the opponent's total score. 
+In the final version of the game - the game scene will be either a 5 x 5 grid or a 3 x 3 grid.  If 5x5, three columns: the columns on the far left, the far right, and the middle will belong to the player. The other two columns will belong to the AI opponent.  The player will only be able to manipulate elements from the middle column, but the other columns will serve as both a form of a reference and also a scoreboard.  There will be a button for "generate". If 3x3, middle column belongs to player and left and right columns belong to opponent.
+
+
 
 [Back to top ^](#)
 
