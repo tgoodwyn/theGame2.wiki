@@ -137,11 +137,26 @@ schedule:
 
 #### Week 3
 ##### weekly goals:
-* make the main menu scene (week 3)
-* add a play button
-  * goes to gameScene
-* add a "high score" button that goes to a high score scene
-  * add a table with high scores and the names input for those high scores
+
+##### Monday 
+* 1 - change UI to landscape 
+
+##### Tuesday
+* 1 - write AI testing program (pre-lunch)
+* 2 - fine tune landscape UI
+
+##### Wednesday
+* 1 - Add element icons (4 hours)
+* 2 - Add element animations (4 hours)
+
+##### Thursday
+* 1 - add a main menu scene
+* 2 - add a high score page
+* 3 - add a settings page where you can change AI difficulty
+
+##### Friday
+* 1 - 
+* 2 - playtesting
 
 
 #### Week 4
