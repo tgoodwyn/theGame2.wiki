@@ -139,20 +139,20 @@ schedule:
 ##### weekly goals:
 
 ##### Monday 
-* 1 - change UI to landscape 
+* 1 - change UI to landscape (complete)
 
 ##### Tuesday
-* 1 - write AI testing program (pre-lunch)
-* 2 - fine tune landscape UI
+* 1 - write AI testing program (complete)
+* 2 - fine tune landscape UI (complete)
 
 ##### Wednesday
-* 1 - Add element icons (4 hours)
-* 2 - Add element animations (4 hours)
+* 1 - add new win condition / label at top (complete)
+* 2 - Build reference scene 
+* 3 - Add transition and button to reference scene
 
 ##### Thursday
-* 1 - add a main menu scene
-* 2 - add a high score page
-* 3 - add a settings page where you can change AI difficulty
+* 1 - fine tune AI with new win condition
+
 
 ##### Friday
 * 1 - 
@@ -167,6 +167,18 @@ schedule:
 * find graphical representations for each elements
 * implement textures - put pictures of elements on top of circles of corresponding colors
 * user testing
+
+#### Monday
+* 1 - Add element icons (4 hours)
+* 2 - Add element animations (4 hours)
+
+#### Tuesday
+* 1 - add a main menu scene
+* 2 - add a high score page
+* 3 - add a settings page where you can change AI difficulty
+
+
+
 
 
 
