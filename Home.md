@@ -147,16 +147,17 @@ schedule:
 
 ##### Wednesday
 * 1 - add new win condition / label at top (complete)
-* 2 - Build reference scene 
-* 3 - Add transition and button to reference scene
+* 2 - Build reference scene (complete)
+* 3 - clean up opening scene (complete)
+* 3 - Add transition and button to reference scene (incomplete)
 
 ##### Thursday
-* 1 - fine tune AI with new win condition
+* 1 - finish reference scene
+* 2 - fine tune AI with new win condition
 
 
 ##### Friday
-* 1 - 
-* 2 - playtesting
+* 1 - playtesting
 
 
 #### Week 4
