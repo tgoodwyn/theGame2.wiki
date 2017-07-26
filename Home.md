@@ -23,10 +23,10 @@ Welcome to the theGame2 wiki!
 ### Game Design
 
 #### Objective
-The goal of the game is to beat the AI opponent.  
+The goal of the game is to build a complete world before the AI opponent does. The elemental ingredients required for a world are: 1 earth, 2 water, 3 wood, 4 fire, 5 metal.
 
 #### Gameplay Mechanics
-The player and the AI alternate turns.  The player has the choice of one of three options a turn. The options are to "generate", "transform", or "balance".  The player selects a starting element at the start of the game: this is the element that the player adds value to when they choose "generate" on a turn. If the player chooses transform for their turn, then they add the value of one of their five elements to the value of the element that it supports - this action resets the value of the transforming element to zero. If the player chooses to balance on their turn, then they remove value from one of the opponent's elements - the value that they remove is their current value of their element that weakens the element of the opponent. A game is won when all of the opponent's elements have a value of 0. A game is lost when all of a player's elements have a value of 0.
+The player and the AI alternate turns.  The player has the choice of one of three options a turn. The options are to "generate", "transform", or "balance".  The player selects a starting element at the start of the game: this is the element that the player adds value to when they choose "generate" on a turn. If the player chooses transform for their turn, then they add the value of one of their five elements to the value of the element that it supports - this action resets the value of the transforming element to zero. If the player chooses to balance on their turn, then they remove value from one of the opponent's elements - the value that they remove is their current value of their element that weakens the element of the opponent. A game is won when the player's elements have values greater than or equal to the ingredient requirements for a complete world. A game is lost if the AI does this before the player.
 
 
 
@@ -46,7 +46,7 @@ metal -> wood
 water -> fire 
 
 #### Level Design
-In the final version of the game - the game scene will be either a 5 x 5 grid or a 3 x 3 grid.  If 5x5, three columns: the columns on the far left, the far right, and the middle will belong to the player. The other two columns will belong to the AI opponent.  The player will only be able to manipulate elements from the middle column, but the other columns will serve as both a form of a reference and also a scoreboard.  There will be a button for "generate". If 3x3, middle column belongs to player and left and right columns belong to opponent.
+The game will start asking the player "Can you build a world in 100 turns?" - and if they do this in 100 turns, then they will next be challenged to do it in fewer number of turns than they did the first time - rounded down to the nearest multiple of 10. (So if they do it in 76 turns, they will be challenged to do it next in 70 turns).
 
 
 
@@ -57,7 +57,11 @@ In the final version of the game - the game scene will be either a 5 x 5 grid or
 ### Technical
 
 #### Scenes
-* Main Menu - title at top saying "The Elements" - "play" button and "high scores" button in middle of screen - graphic in the background with all the elements
+* loading scene - gives some flavor/background to the game, has "play" button that takes player to the element selection scene
+* element selection scene
+* game scene
+* reference scene - two pentagons representing the two cycles, generation and destruction
+
 
 #### Controls/Input
 Player has three options per turn. They generate by hitting the generate button.  They transform by dragging the element in their middle column that they want to transform to the element beneath it.  They balance by dragging the element in their middle column to the element to the right of it. There will be a button for "advance turn", meaning they have made their choice for the turn and now the AI opponent will take their turn.
@@ -71,13 +75,9 @@ Player has three options per turn. They generate by hitting the generate button.
 
 * SKS
   * loading scene
-  * main menu scene
+  * element selection scene
   * gameScene
-  * High score page
-  * settings page
-    * two settings to start
-      * number of columns
-      * AI difficulty
+  * referenceScene
 
 
 [Back to top ^](#)
@@ -169,18 +169,13 @@ schedule:
 * user testing
 
 #### Monday
-* 1 - Add element icons (4 hours)
-* 2 - Add element animations (4 hours)
+* 1 - Add element icons 
 
 #### Tuesday
-* 1 - add a main menu scene
-* 2 - add a high score page
-* 3 - add a settings page where you can change AI difficulty
+* 1 - add loading scene
 
-
-
-
-
+#### Wednesday/Thursday
+* 1 - element animations
 
 
 #### Week 5
