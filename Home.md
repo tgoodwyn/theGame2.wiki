@@ -152,12 +152,14 @@ schedule:
 * 3 - Add transition and button to reference scene (incomplete)
 
 ##### Thursday
-* 1 - finish reference scene
-* 2 - fine tune AI with new win condition
+* 1 - build new game(complete)
+* 2 - create number threshold
+* 3 - add "world event" for when it crosses number threshold (purely aesthetic, does not change numbers)
 
 
 ##### Friday
-* 1 - playtesting
+* 1 - start work on art
+* 2 - playtesting
 
 
 #### Week 4
